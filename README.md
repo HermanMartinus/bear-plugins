@@ -132,37 +132,25 @@ Count and display total posts and pages in the dashboard.
 
 [Code](/plugins/dashboard-post-counter.js)
 
-### Fix New Lines in Posts
-Automatically ensures all lines have two spaces at the end, so Markdown will render new lines. Without two spaces at the end, text written on different lines (*without a blank line between them*) will render in your post as being on one line.
+### Rich text editor
 
-[Code](/plugins/newline-fixer.js)
+Format posts, pages and your homepage with a toolbar and live Markdown styling. Navigation gets a smaller set of tools for links and inline formatting. The editor uses Bear's own textareas, draft recovery, media picker and preview. It loads no external scripts.
 
-### Overtype editor
+Select text or place the cursor where you want to write. Use **Cmd** (Mac) or **Ctrl** with **B** for bold, **I** for italics, **K** for a link or **/** for the shortcut guide. Press **Enter** to continue a list and **Enter** again on an empty item to finish it.
 
-Replaces the Bear Blog post editor with the Overtype markdown editor, providing syntax highlighting and shortcuts for markdown features.
+Use **Code** (**Cmd/Ctrl + E**) on part of a line for inline code. Select a full line or several lines to create a fenced code block. **Code block** (**Cmd/Ctrl + Shift + E**) always works on whole lines.
 
-[Code](/plugins/overtype.js)
+The toolbar replaces the links below the editor. **Insert media** opens Bear's file picker directly. The folder opens the media manager, the eye previews a post or page, and the book opens the Markdown cheatsheet.
+
+Toggle styling with **Aa**. Markdown stays editable when styling switches off automatically above 50,000 characters or 3,000 lines.
+
+[Code](/plugins/rich-text-editor.js)
 
 ### Skip navigation
 
 Adds a "Skip to main content" link as the first focusable element on the dashboard, allowing keyboard users and screen readers to bypass navigation and jump directly to the main content area.
 
 [Code](/plugins/dashboard-skip-nav.js)
-
-### Ace editor
-
-Replaces the Bear Blog post editor with the Ace code editor, providing Markdown syntax highlighting and enhanced editing features.
-
-The plugin loads its dependencies automatically — no extra script tags needed.
-
-The [CSS](plugins/ace-editor/styles.css) file can optionally be added to your Dashboard Styles for a customised Solarized Dark theme with Markdown-aware styling.
-
-[Code](/plugins/ace-editor/ace-editor.js)
-
-
-### Markdown power-editor
-
-The [Markdown power-editor](https://fischr.org/markdown-power-editor-for-bear-blog/) by René is custom built for Bear and pretty neat.*
 
 ### Word Counter
 
